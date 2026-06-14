@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Team Leader Service Desk - Iasi",
+    "company": "SCC Services Romania",
+    "city": "Iași",
+    "posting_date": null,
+    "start_date": null,
+    "salary_if_stated": null,
+    "key_requirements": [
+      "Hardware (PC) knowledge",
+      "Above-average Windows knowledge (Windows Server / Windows client)",
+      "MS Office and networking (LAN) knowledge",
+      "Customer-oriented attitude; phone and written communication",
+      "Team leadership experience"
+    ],
+    "application_url": "https://www.hipo.ro/locuri-de-munca/locuri_de_munca/22979/SCC-Services-Romania/Team-Leader-Service-Desk-Iasi",
+    "source_board": "hipo.ro",
+    "_note": "URL surfaced via web search and corroborated with requirement details; page itself returned HTTP 403 to WebFetch so contents not directly fetched. Role is team-lead level (not strictly entry-level) but is a service-desk role in Iasi. Requirements text references older Windows versions (XP/Server 2003) suggesting this listing may be long-standing/possibly stale; open status NOT confirmed."
+  }
+]

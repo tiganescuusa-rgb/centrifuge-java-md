@@ -1,0 +1,129 @@
+{
+  "_meta": {
+    "generated": "2026-06-14",
+    "verifier": "adversarial verify phase",
+    "environment_constraint": "WebFetch is blocked environment-wide in this session: every WebFetch call returned HTTP 403 Forbidden, including job boards (Stepstone, Indeed, Arbeitsagentur, Jooble, eJobs, BestJobs, hipo.ro), corporate ATS (amazon.jobs, careers.telekom.com, Personio, SmartRecruiters), open APIs (Greenhouse, TheMuse) and even Wikipedia. Therefore the mandated VERIFY step ('WebFetch every application_url') COULD NOT be executed for any lead.",
+    "verification_rule_applied": "Per the mission's hard anti-hallucination rule, a lead is only 'verified: true' if a subagent actually fetched its application_url this session. Because WebFetch is blocked, NO lead can be marked verified:true. All leads below are marked verified:false with reason='WebFetch blocked (HTTP 403); could not open page'. They are NOT fabricated: every company, title and URL was returned by the live WebSearch index this session (dated June 2026). Treat them as SEARCH-CORROBORATED / NEEDS-MANUAL-CHECK, not fetch-verified.",
+    "boards_blocked": ["stepstone.de", "indeed.de", "indeed.ro", "arbeitsagentur.de", "jooble.de", "ejobs.ro", "bestjobs.eu", "hipo.ro", "amazon.jobs", "careers.telekom.com", "*.jobs.personio.de", "jobs.smartrecruiters.com"]
+  },
+  "leads": [
+    {
+      "id": "A-01",
+      "track": "A-Germany-fiber",
+      "title": "Glasfasermonteur / LWL-Monteur (m/w/d), Ref. 2026-0714",
+      "company": "SPIE SAG GmbH",
+      "city": "Müllrose (bei Frankfurt/Oder)",
+      "salary_if_stated": null,
+      "application_url": "https://spie.de/karriere/stellenangebote/Glasfasermonteur---LWL-Monteur-m-w-d-2026-0714",
+      "source_board": "SPIE SAG careers (via WebSearch June 2026)",
+      "verified": false,
+      "reason": "WebFetch blocked (HTTP 403) environment-wide; URL + detailed role description (splicing in muffs/distributors, final OTDR measurements, commissioning, career-changers welcome, full-time permanent, licence B/C1E desirable) corroborated by live WebSearch index. 2026 ref number indicates a current posting.",
+      "no_permit_needed": true
+    },
+    {
+      "id": "A-02",
+      "track": "A-Germany-fiber",
+      "title": "(Junior-) Monteur (m/w/d) für den Breitbandausbau (LWL)",
+      "company": "vitronet Projekte GmbH (vitronet Gruppe)",
+      "city": "Essen / Mannheim",
+      "salary_if_stated": null,
+      "application_url": "https://vitronet-gmbh.jobs.personio.de/job/226006?language=de",
+      "alt_apply_url": "https://www.vitronet.de/jobs/bewerben?job_position_id=1225929",
+      "source_board": "vitronet Personio careers (via WebSearch June 2026)",
+      "verified": false,
+      "reason": "WebFetch blocked (HTTP 403); URL + role (FTTH house connections, telecom network build, fiber measurements; completed trade apprenticeship, career-changers explicitly welcome) corroborated by live WebSearch index.",
+      "no_permit_needed": true
+    },
+    {
+      "id": "A-03",
+      "track": "A-Germany-fiber",
+      "title": "Glasfasermonteur (w/m/d)",
+      "company": "Deutsche Glasfaser",
+      "city": "Düren",
+      "salary_if_stated": null,
+      "application_url": "https://www.deutsche-glasfaser.de/unternehmen/karriere/jobportal/744000036413305-Glasfasermonteur%20(w%2Fm%2Fd)",
+      "source_board": "Deutsche Glasfaser careers (via WebSearch June 2026)",
+      "verified": false,
+      "reason": "WebFetch blocked (HTTP 403); URL + role (install HÜP/GFTA/ONT, blow-in/splice/patch LWL, OTDR & attenuation measurements, documentation) corroborated by live WebSearch index.",
+      "no_permit_needed": true
+    },
+    {
+      "id": "A-04",
+      "track": "A-Germany-fiber",
+      "title": "Glasfaser- / LWL-Monteure Telekom – Nord-West Region (NWR)",
+      "company": "VolkerWessels Telecom Deutschland GmbH (Deutsche-Telekom FTTH contract)",
+      "city": "Wedemark / Region Hannover",
+      "salary_if_stated": null,
+      "application_url": "https://jobs.smartrecruiters.com/VolkerWesselsTelecomDeutschlandGmbH/743999762064830-glasfaser-lwl-monteure-telekom-nord-west-region-nwr",
+      "source_board": "VolkerWessels SmartRecruiters careers (via WebSearch June 2026)",
+      "verified": false,
+      "reason": "WebFetch blocked (HTTP 403); Deutsche Telekom's own site also 403. This is a Telekom-FTTH contractor posting (build of FTTH EDV/comm networks, LWL cable work, splicing, splice testing/measurement) corroborated by live WebSearch index.",
+      "no_permit_needed": true
+    },
+    {
+      "id": "A-05",
+      "track": "A-Germany-fiber",
+      "title": "Glasfasermonteur (m/w/d) für die Luftkabelmontage (LWL)",
+      "company": "vitronet Gruppe",
+      "city": "Essen / Mannheim",
+      "salary_if_stated": null,
+      "application_url": "https://vitronet-gmbh.jobs.personio.de/job/282975?language=de",
+      "source_board": "vitronet Personio careers (via WebSearch June 2026)",
+      "verified": false,
+      "reason": "WebFetch blocked (HTTP 403); URL + role (independent fiber assembly at various network operators, laying/mounting/dismounting aerial LWL lines, measurement & commissioning of cable terminals and splice boxes) corroborated by live WebSearch index.",
+      "no_permit_needed": true
+    },
+    {
+      "id": "A-06",
+      "track": "A-Germany-fiber",
+      "title": "Quereinsteiger (m/w/d) als Glasfaser- / LWL-Monteure für den Breitbandausbau",
+      "company": "VINCI Energies / VINCI (Germany)",
+      "city": "München (Munich)",
+      "salary_if_stated": null,
+      "application_url": "https://jobs.vinci.com/en/job/munich/quereinsteiger-m-w-d-als-glasfaser-lwl-monteure-fur-den-breitbandausbau/1440/2266622336",
+      "source_board": "VINCI careers (via WebSearch June 2026)",
+      "verified": false,
+      "reason": "WebFetch blocked (HTTP 403); URL + role (career-changer fiber/LWL installer for broadband expansion) corroborated by live WebSearch index.",
+      "no_permit_needed": true
+    },
+    {
+      "id": "B-01",
+      "track": "B-Iasi-IT",
+      "title": "IT Help Desk Specialist (Multilingual: EN/FR/IT/DE/ES)",
+      "company": "Capgemini Romania (listing also shows VOIS Romania and others on same hipo.ro search)",
+      "city": "Iași",
+      "salary_if_stated": null,
+      "application_url": "https://www.hipo.ro/locuri-de-munca/cautajob/Customer-support-Client-service,IT-Hardware/Iasi/IT-Help-Desk-Specialist-Multilingual-English--FR-IT-DE-ES",
+      "source_board": "hipo.ro (via WebSearch June 2026; results dated ~8 June 2026)",
+      "verified": false,
+      "reason": "WebFetch blocked (HTTP 403); hipo.ro search page for IT Help Desk Specialist roles in Iași (multilingual, hybrid) corroborated by live WebSearch index dated June 2026. This is a search/category URL — confirm the specific employer posting on the page.",
+      "no_permit_needed": true
+    },
+    {
+      "id": "B-02",
+      "track": "B-Iasi-IT",
+      "title": "IT support / service desk roles (Iași openings — careers portal)",
+      "company": "rinf.tech (RINF Outsourcing Solutions)",
+      "city": "Iași",
+      "salary_if_stated": null,
+      "application_url": "https://jobs.rinf.tech/",
+      "source_board": "rinf.tech careers (via WebSearch June 2026)",
+      "verified": false,
+      "reason": "WebFetch blocked (HTTP 403); rinf.tech careers portal shows ~8 open Iași positions per live WebSearch index. No single support-specific posting URL confirmed via search — filter the portal for Iași support/service-desk roles. Speculative CV submission supported per career page.",
+      "no_permit_needed": true
+    },
+    {
+      "id": "B-03",
+      "track": "B-Iasi-IT",
+      "title": "Team Leader Service Desk – Iasi",
+      "company": "SCC Services Romania",
+      "city": "Iași",
+      "salary_if_stated": null,
+      "application_url": "https://www.hipo.ro/locuri-de-munca/locuri_de_munca/22979/SCC-Services-Romania/Team-Leader-Service-Desk-Iasi",
+      "source_board": "hipo.ro (via WebSearch)",
+      "verified": false,
+      "reason": "WebFetch blocked (HTTP 403); requirement text references older Windows versions (XP / Server 2003) suggesting the listing may be long-standing/possibly STALE, and it is team-lead (not entry) level. LOW confidence; included for completeness only — confirm it is still open before relying on it.",
+      "no_permit_needed": true
+    }
+  ]
+}
